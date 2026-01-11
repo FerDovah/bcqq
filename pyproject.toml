@@ -1,0 +1,25 @@
+[tool.poetry]
+name = "quantum-agents"
+version = "0.1.0"
+description = ""
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+packages = [{include = "src"}]
+
+[tool.poetry.dependencies]
+python = "~3.11"
+tensorflow = "2.15.0"
+tensorflow-quantum = "*"
+numpy = "*"
+pandas = "*"
+matplotlib = "*"
+seaborn = "*"
+scikit-learn = "*"
+sympy = "*"
+gym = "*"
+ipykernel = "*"
+gymnasium = {extras = ["box2d"], version = "^1.2.2"}
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
